@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "react-native-svg-non-scaling-stroke-leak",
+    "slug": "react-native-svg-non-scaling-stroke-leak",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.nonscalingstrokeleak"
+    },
+    "android": {
+      "predictiveBackGestureEnabled": false,
+      "package": "com.example.nonscalingstrokeleak"
+    }
+  }
+}

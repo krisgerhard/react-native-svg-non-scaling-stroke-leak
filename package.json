@@ -1,0 +1,36 @@
+{
+  "name": "react-native-svg-non-scaling-stroke-leak",
+  "version": "1.0.0",
+  "license": "MIT",
+  "main": "index.ts",
+  "dependencies": {
+    "expo": "~58.1.2",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-svg": "15.16.2"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "ios": "expo run:ios",
+    "android": "expo run:android"
+  },
+  "private": true,
+  "expo": {
+    "install": {
+      "exclude": [
+        "react-native-svg"
+      ]
+    },
+    "autolinking": {
+      "ios": {
+        "buildFromSource": [
+          "react-native-svg"
+        ]
+      }
+    }
+  }
+}
